@@ -1873,8 +1873,6 @@ function showThermalPrinterOptionModal(rec) {
     }
   };
 }
-  };
-}
 
 function initBluetoothPrinterTopbar() {
   const btn = document.getElementById('btn-topbar-printer');

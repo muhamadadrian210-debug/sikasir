@@ -1,5 +1,5 @@
-const CACHE_SHELL = 'sikasir-shell-v402';
-const CACHE_DATA = 'sikasir-data-v402';
+const CACHE_SHELL = 'sikasir-shell-v403';
+const CACHE_DATA = 'sikasir-data-v403';
 const ACTIVE_CACHES = [CACHE_SHELL, CACHE_DATA];
 
 const SHELL = [
