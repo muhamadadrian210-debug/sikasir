@@ -84,6 +84,12 @@ app.use('/api/license', licenseRoutes);
 /** Radar CEO & Lisensi: Akses Khusus Founder PIN 241204 */
 app.use('/api/ceo', ceoRoutes);
 
+/** Cron backup harian otomatis (auth internal via CRON_SECRET Bearer) */
+app.get('/api/cron/daily-backup', (req, res, next) => {
+  req.url = '/cron/daily-backup';
+  return backupRoutes(req, res, next);
+});
+
 /** Setup admin pertama: tidak butuh auth */
 app.use('/api/setup', setupRoutes);
 
