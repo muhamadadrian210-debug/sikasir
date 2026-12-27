@@ -262,7 +262,7 @@ window.addEventListener('unhandledrejection', function(e) {
 const MODE_KEY = 'sikasir_app_mode';
 
 if (!getToken()) {
-  window.location.href = '/';
+  window.location.href = '/login.html';
 }
 
 const user = getUser() || { username: 'Kasir', role: 'admin', tenant_name: 'SiKasir Store' };
@@ -3706,7 +3706,7 @@ if (btnLogoutEl) {
     setToken(null);
     setUser(null);
     localStorage.removeItem(MODE_KEY);
-    window.location.href = '/';
+    window.location.href = '/login.html';
   };
 }
 

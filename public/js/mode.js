@@ -3,12 +3,12 @@ import { getToken, getUser } from './api.js';
 const MODE_KEY = 'sikasir_app_mode';
 
 if (!getToken()) {
-  window.location.href = '/';
+  window.location.href = '/login.html';
 }
 
 const user = getUser();
 if (!user) {
-  window.location.href = '/';
+  window.location.href = '/login.html';
 }
 
 const isAdmin = user.role === 'admin';

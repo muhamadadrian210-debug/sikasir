@@ -3,290 +3,332 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#f8fafc" />
-    <title>SiKasir · Aplikasi Kasir, Stok &amp; Pembukuan Usaha</title>
-    <meta name="description" content="Aplikasi kasir terintegrasi untuk Retail, Minimarket, Kafe, Apotek, hingga Usaha Jasa. Transaksi tunai, QRIS meja kasir, kasbon, cetak struk thermal, dan rekap omzet per kasir." />
+    <meta name="theme-color" content="#f4f1ea" />
+    <title>SiKasir: Aplikasi Kasir, Stok &amp; Pembukuan Usaha</title>
+    <meta name="description" content="Berhenti pakai buku tulis dan aplikasi kasir yang nyedot biaya tiap bulan. SiKasir jalan offline, scan barcode lewat HP atau USB, cetak struk thermal, dan tutup celah kebocoran stok dari hari pertama." />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="SiKasir" />
     <meta property="og:url" content="https://sikasir-alpha.vercel.app/" />
-    <meta property="og:title" content="SiKasir · Aplikasi Kasir, Stok &amp; Pembukuan Usaha" />
-    <meta property="og:description" content="Transaksi kasir tunai, QRIS meja kasir, dan piutang pelanggan. Cetak struk thermal 58mm/80mm serta rincian omzet harian per staf kasir dan backoffice." />
+    <meta property="og:title" content="SiKasir: Kasir Cepat, Stok Terkunci, Laporan Beres" />
+    <meta property="og:description" content="Sistem kasir produksi oleh PT Sivilize Corp Indonesia untuk toko retail, minimarket, kafe, apotek, dan usaha jasa. Jalan offline, cetak struk thermal 58mm dan 80mm." />
     <meta property="og:image" content="https://sikasir-alpha.vercel.app/og-image.png" />
-    <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="SiKasir · Aplikasi Kasir, Stok &amp; Pembukuan Usaha" />
-    <meta name="twitter:description" content="Transaksi kasir tunai, QRIS meja kasir, dan piutang pelanggan. Cetak struk thermal 58mm/80mm serta rincian omzet harian per staf kasir dan backoffice." />
-    <meta name="twitter:image" content="https://sikasir-alpha.vercel.app/og-image.png" />
+    <meta name="twitter:title" content="SiKasir: Kasir Cepat, Stok Terkunci, Laporan Beres" />
+    <meta name="twitter:description" content="Tutup celah kebocoran kasir dan stok tanpa bayar fitur sampah. Aplikasi kasir Web PWA dan Android dari PT Sivilize Corp Indonesia." />
     <link rel="manifest" href="/manifest.json" />
-    <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <meta name="apple-mobile-web-app-title" content="SiKasir" />
-    <meta name="application-name" content="SiKasir" />
     <link rel="icon" type="image/svg+xml" href="/icons/logo.svg" />
     <link rel="apple-touch-icon" sizes="192x192" href="/icons/icon-192.png" />
-    <link rel="apple-touch-icon" sizes="512x512" href="/icons/icon-512.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="/css/app.css?v=3.9.1" />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/landing.css?v=1.0.0" />
   </head>
   <body>
-    <div class="login-page">
-      <div class="landing-split-container">
-        <!-- Left Side: Hero Showcase -->
-        <div class="landing-hero">
-          <div class="hero-pill-badge">
-            <span>Point of Sale System · v3.9.0</span>
-          </div>
-          <h1 class="hero-title">
-            Kelola Transaksi Toko <span>Cepat, Akurat &amp; Efisien</span>
-          </h1>
-          <p class="hero-subtitle">
-            Aplikasi kasir terintegrasi untuk Minimarket, Toko Retail, Cafe, Apotek, hingga Usaha Kuliner dengan pencatatan stok dan laporan laba rugi otomatis.
-          </p>
+    <a class="skip-link" href="#main">Loncat ke isi halaman</a>
 
-          <div class="hero-features-grid">
-            <div class="hero-feat-card">
-              <div class="hero-feat-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><line x1="7" y1="12" x2="17" y2="12"/></svg>
-              </div>
-              <div>
-                <div class="hero-feat-title">Scan Barcode Cepat</div>
-                <div class="hero-feat-desc">Kamera HP, webcam, dan hardware scanner barcode USB</div>
-              </div>
-            </div>
-            <div class="hero-feat-card">
-              <div class="hero-feat-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 3 4 4-4 4"/><path d="M20 7H4"/><path d="m8 21-4-4 4-4"/><path d="M4 17h16"/></svg>
-              </div>
-              <div>
-                <div class="hero-feat-title">Multi-Cabang &amp; Mutasi</div>
-                <div class="hero-feat-desc">Manajemen inventori dan mutasi stok antar gerai</div>
-              </div>
-            </div>
-            <div class="hero-feat-card">
-              <div class="hero-feat-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-              </div>
-              <div>
-                <div class="hero-feat-title">Laba Rugi Otomatis</div>
-                <div class="hero-feat-desc">Rekap omset harian, modal barang, dan margin keuntungan</div>
-              </div>
-            </div>
-            <div class="hero-feat-card">
-              <div class="hero-feat-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-              </div>
-              <div>
-                <div class="hero-feat-title">Mode Offline PWA</div>
-                <div class="hero-feat-desc">Kasir tetap dapat mencatat transaksi saat internet terputus</div>
-              </div>
-            </div>
-          </div>
-        </div>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/">
+          <img src="/icons/logo.svg" alt="Logo SiKasir" width="30" height="30" />
+          <span>SiKasir</span>
+        </a>
 
-        <!-- Right Side: Auth Card -->
-        <div class="login-card">
-          <div class="login-brand">
-            <img src="/icons/logo.svg" alt="SiKasir" width="36" height="36" style="border-radius: 8px;" />
-            <div>
-              <h1 style="margin: 0; font-size: 1.35rem;">SiKasir</h1>
-              <p style="margin: 0; font-size: 0.8rem; color: var(--text-muted);">
-                Point of Sale & Retail Management
-              </p>
-            </div>
-          </div>
+        <nav class="site-nav" aria-label="Navigasi utama">
+          <a href="#kemampuan">Fitur</a>
+          <a href="#perbandingan">Perbandingan</a>
+          <a href="#manifesto">Kenyataan Pasar</a>
+          <a href="#faq">FAQ</a>
+        </nav>
 
-          <div id="login-alert" class="alert alert-error hidden"></div>
-
-          <div class="auth-tabs" role="tablist">
-            <button type="button" class="auth-tab active" id="tab-login" data-panel="login" aria-selected="true">
-              Masuk Akun
-            </button>
-            <button type="button" class="auth-tab" id="tab-register" data-panel="register" aria-selected="false">
-              Daftar Toko
-            </button>
-            <button type="button" class="auth-tab" id="tab-activate" data-panel="activate" aria-selected="false">
-              Aktivasi Lisensi
-            </button>
-          </div>
-
-          <!-- Login Form -->
-          <form id="login-form" class="auth-panel" data-panel="login">
-            <div class="field">
-              <label for="company-id-login">Company ID / Kode Toko (Opsional)</label>
-              <input id="company-id-login" name="company_id" placeholder="Kosongkan jika toko tunggal" />
-            </div>
-            <div class="field">
-              <label for="username">Username</label>
-              <input id="username" name="username" autocomplete="username" required placeholder="Masukkan username" />
-            </div>
-            <div class="field">
-              <label for="password">Password</label>
-              <div class="password-field">
-                <input
-                  id="password"
-                  name="password"
-                  type="password"
-                  autocomplete="current-password"
-                  required
-                  placeholder="Masukkan password"
-                />
-                <button type="button" class="btn-pw-toggle" data-pw-target="password">
-                  Lihat
-                </button>
-              </div>
-            </div>
-            <button type="submit" class="btn btn-primary btn-block" style="padding: 0.75rem; font-size: 0.95rem; margin-top: 0.5rem;">
-              Masuk ke Kasir
-            </button>
-          </form>
-
-          <!-- Register Form -->
-          <form id="register-form" class="auth-panel hidden" data-panel="register">
-            <p class="auth-hint">Buat toko baru untuk memulai usaha Anda dengan SiKasir.</p>
-            <div class="field">
-              <label for="reg-store-name">Nama Toko / Usaha</label>
-              <input id="reg-store-name" name="store_name" required placeholder="Contoh: Toko Berkah Jaya" />
-            </div>
-            <div class="field">
-              <label for="reg-store-type">Jenis Usaha / Retail</label>
-              <select id="reg-store-type" name="store_type" required>
-                <option value="">Pilih jenis usaha</option>
-                <optgroup label="Retail &amp; Toko Kelontong">
-                  <option value="Minimarket">Minimarket</option>
-                  <option value="Toko Kelontong">Toko Kelontong</option>
-                  <option value="Warung Sembako">Warung Sembako</option>
-                  <option value="Toko Pakaian / Fashion">Toko Pakaian / Fashion</option>
-                  <option value="Toko Elektronik">Toko Elektronik / HP</option>
-                  <option value="Toko Peralatan Rumah Tangga">Peralatan Rumah Tangga</option>
-                  <option value="Toko Alat Tulis / ATK">Toko Alat Tulis / ATK</option>
-                  <option value="Toko Kosmetik / Kecantikan">Kosmetik &amp; Kecantikan</option>
-                  <option value="Pet Shop">Pet Shop</option>
-                </optgroup>
-                <optgroup label="Kuliner (F&amp;B)">
-                  <option value="Cafe / Kedai Kopi">Cafe / Kedai Kopi</option>
-                  <option value="Restoran">Restoran</option>
-                  <option value="Warung Makan / Tegal">Warung Makan / Tegal</option>
-                  <option value="Toko Kue / Bakery">Toko Kue / Bakery</option>
-                </optgroup>
-                <optgroup label="Kesehatan &amp; Jasa">
-                  <option value="Apotek / Toko Obat">Apotek / Toko Obat</option>
-                  <option value="Klinik Kesehatan">Klinik Kesehatan</option>
-                  <option value="Barbershop / Pangkas Rambut">Barbershop / Pangkas Rambut</option>
-                  <option value="Salon Kecantikan">Salon Kecantikan</option>
-                  <option value="Laundry">Laundry Kiloan / Satuan</option>
-                  <option value="Bengkel Motor / Mobil">Bengkel Motor / Mobil</option>
-                </optgroup>
-                <optgroup label="Material &amp; Agen">
-                  <option value="Toko Bangunan / Material">Toko Bangunan / Material</option>
-                  <option value="Agen Gas &amp; Galon">Agen Gas &amp; Galon</option>
-                  <option value="Lainnya">Lainnya</option>
-                </optgroup>
-              </select>
-            </div>
-            <div class="field">
-              <label for="reg-company-id">Company ID (Opsional)</label>
-              <input id="reg-company-id" name="company_id" placeholder="Hanya untuk holding multi-cabang" />
-            </div>
-            <div class="field">
-              <label for="reg-username">Username Admin</label>
-              <input id="reg-username" name="username" required placeholder="Contoh: admin" />
-            </div>
-            <div class="field">
-              <label for="reg-password">Password</label>
-              <div class="password-field">
-                <input id="reg-password" name="password" type="password" required placeholder="Minimal 8 karakter" />
-                <button type="button" class="btn-pw-toggle" data-pw-target="reg-password">
-                  Lihat
-                </button>
-              </div>
-            </div>
-            <div class="field">
-              <label for="reg-password-confirm">Ulangi Password</label>
-              <div class="password-field">
-                <input id="reg-password-confirm" name="password_confirm" type="password" required placeholder="Ulangi password" />
-                <button type="button" class="btn-pw-toggle" data-pw-target="reg-password-confirm">
-                  Lihat
-                </button>
-              </div>
-            </div>
-            <button type="submit" class="btn btn-primary btn-block" style="padding: 0.75rem; font-size: 0.95rem; margin-top: 0.5rem;">
-              Daftar &amp; Buka Toko
-            </button>
-          </form>
-
-          <!-- Activation Form -->
-          <form id="activate-form" class="auth-panel hidden" data-panel="activate">
-            <p class="auth-hint">Masukkan kode lisensi untuk mengaktifkan akun toko SiKasir Anda.</p>
-            <div class="field">
-              <label for="act-code">Kode Aktivasi Lisensi</label>
-              <input id="act-code" name="code" required placeholder="Contoh: SIV-POS-30D" style="text-transform: uppercase; font-family: monospace; font-weight: 700; letter-spacing: 1px;" />
-            </div>
-            <div class="field">
-              <label for="act-store-name">Nama Toko / Usaha (Opsional)</label>
-              <input id="act-store-name" name="store_name" placeholder="Kosongkan jika ingin otomatis dari lisensi" />
-            </div>
-            <div class="field">
-              <label for="act-store-type">Jenis Usaha</label>
-              <select id="act-store-type" name="store_type" required>
-                <optgroup label="Kuliner (F&amp;B)">
-                  <option value="Cafe / Kedai Kopi" selected>Cafe / Kedai Kopi</option>
-                  <option value="Restoran">Restoran</option>
-                  <option value="Warung Makan / Tegal">Warung Makan / Tegal</option>
-                  <option value="Toko Kue / Bakery">Toko Kue / Bakery</option>
-                </optgroup>
-                <optgroup label="Retail &amp; Non-F&amp;B">
-                  <option value="Minimarket">Minimarket</option>
-                  <option value="Apotek / Toko Obat">Apotek / Toko Obat</option>
-                  <option value="Toko Pakaian / Fashion">Toko Pakaian / Fashion</option>
-                  <option value="Bengkel Motor / Mobil">Bengkel Motor / Mobil</option>
-                  <option value="Lainnya">Retail Lainnya</option>
-                </optgroup>
-              </select>
-            </div>
-            <button type="submit" id="btn-activate-submit" class="btn btn-primary btn-block" style="padding: 0.75rem; font-size: 0.95rem; margin-top: 0.5rem;">
-              Aktifkan Lisensi
-            </button>
-          </form>
-
-          <div style="margin-top: 1.25rem; padding-top: 0.75rem; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 8px;">
-            <button type="button" class="btn btn-primary btn-block pwa-install-trigger" id="btn-pwa-login" data-pwa-install style="background: #059669; border-color: #047857; color: #FFFFFF; font-weight: 700; padding: 0.7rem; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              Pasang Aplikasi Web PWA (Instan Tanpa Unduh)
-            </button>
-            <a href="/download/apk" class="btn btn-block" id="btn-download-apk" style="background: #0F172A; border: 1px solid #334155; color: #38BDF8; font-weight: 700; padding: 0.7rem; font-size: 0.9rem; display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; border-radius: 8px; transition: all 0.2s; cursor: pointer;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v10m0 0l-4-4m4 4l4-4"/><path d="M3 17a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3"/></svg>
-              Download File APK Android (SiKasir Native)
-            </a>
-            <div style="font-size: 0.78rem; color: var(--text-muted); text-align: center;">
-              Pilih PWA (langsung pasang via browser) atau APK Android untuk performa native offline
-            </div>
-          </div>
+        <div class="header-actions">
+          <a class="btn btn-primary" href="/login.html">Masuk Kasir</a>
         </div>
       </div>
-    </div>
-    <footer class="app-footer-watermark">SiKasir POS · Modern Retail POS System</footer>
+    </header>
 
-    <!-- Modal Aktivasi Lisensi -->
-    <div id="modal-activation-success" class="hidden" style="position: fixed; inset: 0; background: rgba(15,23,42,0.45); display: flex; align-items: center; justify-content: center; z-index: 99999; padding: 20px;">
-      <div style="background: var(--bg-surface); color: var(--text-main); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px 24px; max-width: 420px; width: 100%; text-align: center; box-shadow: var(--shadow-lg);">
-        <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--primary-subtle); color: var(--primary); display: flex; align-items: center; justify-content: center; margin: 0 auto 12px auto;">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <h1 class="hero-title">Berhenti Mengurus Toko Pakai Buku Tulis dan Doa.</h1>
+            <p class="hero-lead">
+              SiKasir mencatat transaksi tunai, QRIS, kasbon, stok multi-cabang, dan laporan laba rugi dalam satu sistem kasir yang tetap jalan saat internet mati.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="/login.html">Masuk atau Daftar Toko</a>
+              <a class="btn btn-outline" href="/download/apk">Unduh APK Android</a>
+            </div>
+            <p class="hero-note">
+              Dikembangkan oleh PT Sivilize Corp Indonesia (NIB 0207260103661). Tersedia versi Web PWA dan Android.
+            </p>
+          </div>
+
+          <aside class="receipt-sheet" aria-label="Contoh struk thermal SiKasir">
+            <div class="receipt-head">
+              <span class="receipt-store">Contoh Struk Thermal 58mm</span>
+              <span class="receipt-tag">Mode offline siap</span>
+            </div>
+            <ul class="receipt-rows">
+              <li>
+                <span class="receipt-item">
+                  Beras Premium 5 kg
+                  <span class="receipt-qty">2 x Rp 74.000</span>
+                </span>
+                <span class="receipt-price">Rp 148.000</span>
+              </li>
+              <li>
+                <span class="receipt-item">
+                  Minyak Goreng 2 liter
+                  <span class="receipt-qty">3 x Rp 36.000</span>
+                </span>
+                <span class="receipt-price">Rp 108.000</span>
+              </li>
+              <li>
+                <span class="receipt-item">
+                  Gula Pasir 1 kg
+                  <span class="receipt-qty">4 x Rp 17.500</span>
+                </span>
+                <span class="receipt-price">Rp 70.000</span>
+              </li>
+            </ul>
+            <div class="receipt-total">
+              <span>Total bayar</span>
+              <strong>Rp 326.000</strong>
+            </div>
+            <div class="receipt-foot">
+              <span>Metode: Tunai / QRIS / Kasbon</span>
+              <span>Shift kasir tercatat otomatis</span>
+            </div>
+          </aside>
         </div>
-        <h3 style="margin: 0 0 8px 0; font-size: 1.25rem; font-weight: 700; color: var(--text-bright);">Aktivasi Lisensi Berhasil</h3>
-        <p id="act-success-message" style="margin: 0 0 20px 0; font-size: 0.9rem; line-height: 1.5; color: var(--text-muted); padding: 12px; background: var(--bg-base); border-radius: var(--radius-sm); border: 1px solid var(--border);"></p>
-        <button type="button" id="btn-proceed-dashboard" class="btn btn-primary btn-block" style="padding: 0.75rem; font-size: 0.95rem;">
-          Buka Aplikasi Kasir
-        </button>
-      </div>
-    </div>
+      </section>
 
-    <script src="/js/samsung-redirect.js"></script>
-    <script src="/js/pwa-install.js" defer></script>
-    <script src="/js/maintenance-guard.js?v=3.10.0"></script>
-    <script type="module" src="/js/login.js?v=3.10.0"></script>
+      <section class="section" id="kemampuan">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="section-title">Fitur yang benar-benar dipakai di meja kasir.</h2>
+            <p class="section-desc">
+              Bukan daftar seratus tombol hiasan yang membuat staf baru bingung. Semua modul di bawah ada di dalam repositori aktif SiKasir hari ini.
+            </p>
+          </div>
+
+          <div class="feature-ledger">
+            <article class="feature-row">
+              <span class="feature-num">01</span>
+              <h3>Scan barcode kamera dan USB</h3>
+              <p>Arahkan kamera HP, webcam laptop, atau tembak langsung dengan scanner USB. Barang masuk keranjang tanpa mengetik nama produk satu per satu saat antrean panjang.</p>
+            </article>
+            <article class="feature-row">
+              <span class="feature-num">02</span>
+              <h3>Jalan offline lewat PWA dan APK</h3>
+              <p>Internet toko sering putus? Katalog muncul instan dari cache lokal tanpa layar loading yang mengunci kasir. Begitu sinyal kembali, data menyusul ke cloud di latar belakang.</p>
+            </article>
+            <article class="feature-row">
+              <span class="feature-num">03</span>
+              <h3>Struk thermal 58mm dan 80mm</h3>
+              <p>Cetak struk rapi lewat printer thermal Bluetooth atau kabel langsung dari aplikasi. Bukti transaksi jelas untuk pembeli sekaligus arsip digital untuk pemilik usaha.</p>
+            </article>
+            <article class="feature-row">
+              <span class="feature-num">04</span>
+              <h3>Shift kasir, kasbon, dan laba rugi</h3>
+              <p>Tutup shift dengan angka yang bisa ditagih. Modal barang, pengeluaran harian, piutang pelanggan, dan margin keuntungan langsung terpisah dari uang pribadi di laci.</p>
+            </article>
+            <article class="feature-row">
+              <span class="feature-num">05</span>
+              <h3>Multi-cabang dan mutasi stok</h3>
+              <p>Pantau stok barang antar gerai dari satu akun. Setiap perpindahan barang, barang masuk, dan penyesuaian tercatat di audit log lengkap dengan nama staf dan waktunya.</p>
+            </article>
+            <article class="feature-row">
+              <span class="feature-num">06</span>
+              <h3>Layar pelanggan dan integrasi meja</h3>
+              <p>Mendukung Customer Display System (CDS) untuk pembeli melihat total belanja serta sinkronisasi dua arah dengan pesanan QR meja Sivilize Dine Lite.</p>
+            </article>
+            <article class="feature-row">
+              <span class="feature-num">07</span>
+              <h3>Proteksi 11 lapis di server</h3>
+              <p>Bukan aplikasi asal jadi yang menaruh kunci database di browser. Dilengkapi firewall server, rate limiting, proteksi CSRF, pemblokiran bot, pencatatan audit, dan backup database.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="perbandingan">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="section-title">Bandingkan sendiri sebelum uang toko ikut bocor.</h2>
+            <p class="section-desc">
+              Pilih cara kerja berdasarkan angka dan risiko di lapangan, bukan berdasarkan janji manis di iklan.
+            </p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="cmp-table">
+              <thead>
+                <tr>
+                  <th scope="col">Aspek operasional</th>
+                  <th scope="col">SiKasir</th>
+                  <th scope="col">Buku tulis dan kalkulator</th>
+                  <th scope="col">Aplikasi kasir sewaan mahal</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Saat internet mati</td>
+                  <td class="cmp-win">Kasir tetap buka dan mencatat dari cache lokal</td>
+                  <td>Bisa dipakai, tapi rawan salah hitung</td>
+                  <td class="cmp-bad">Banyak yang macet atau menunggu jaringan</td>
+                </tr>
+                <tr>
+                  <td>Kontrol manipulasi nota</td>
+                  <td class="cmp-win">Audit log mencatat aksi, waktu, dan akun staf</td>
+                  <td class="cmp-bad">Halaman bisa disobek atau harga diganti</td>
+                  <td>Terkadang dikunci di paket paling mahal</td>
+                </tr>
+                <tr>
+                  <td>Kasbon dan pengeluaran</td>
+                  <td class="cmp-win">Terintegrasi langsung ke laporan laba rugi</td>
+                  <td class="cmp-bad">Sering lupa ditagih atau tercecer</td>
+                  <td>Sering jadi add-on berbayar terpisah</td>
+                </tr>
+                <tr>
+                  <td>Struk thermal dan barcode</td>
+                  <td class="cmp-win">Kamera HP, scanner USB, 58mm dan 80mm</td>
+                  <td class="cmp-bad">Tulis manual, antrean lambat</td>
+                  <td>Umumnya mewajibkan beli hardware bundling</td>
+                </tr>
+                <tr>
+                  <td>Keamanan data toko</td>
+                  <td class="cmp-win">Firewall 11 lapis, CSRF, dan backup teratur</td>
+                  <td class="cmp-bad">Buku hilang, seluruh catatan lenyap</td>
+                  <td>Data terkunci di ekosistem vendor</td>
+                </tr>
+                <tr>
+                  <td>Jalur Android dan Web</td>
+                  <td class="cmp-win">Web PWA instan dan APK Android tersedia</td>
+                  <td class="cmp-bad">Tidak ada sinkronisasi pemilik</td>
+                  <td>Akses multi-perangkat dibatasi per lisensi</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-dark" id="manifesto">
+        <div class="wrap manifesto-grid">
+          <div>
+            <h2 class="section-title">Banyak pemilik toko bangga omzet ramai, padahal uangnya bocor di meja kasir sendiri.</h2>
+          </div>
+
+          <div class="manifesto-body">
+            <p>
+              <strong>Mari bicara jujur tanpa basa-basi sopan yang palsu.</strong> Masih banyak pemilik usaha yang merasa hemat karena cuma pakai buku nota dan kalkulator pasar. Padahal satu selisih stok kecil setiap hari dan lima kasbon yang lupa dicatat dalam setahun nilainya jauh lebih besar daripada biaya sistem kasir resmi.
+            </p>
+            <p>
+              Di sisi lain, pasar aplikasi kasir hari ini juga tidak kalah konyol. Banyak vendor sibuk menjual tampilan warna-warni hasil template, memaksa pemilik toko membayar mahal tiap bulan untuk fitur yang tidak pernah disentuh, lalu saat pemilik toko butuh mengecek keamanan atau meminta cadangan data sendiri, jawabannya selalu berbelit.
+            </p>
+
+            <ul class="manifesto-list">
+              <li>
+                <h3>Menunggu stok habis baru sadar barang hilang</h3>
+                <p>Kalau catatan masuk dan keluar masih mengandalkan ingatan penjaga toko, jangan salahkan karyawan saat laporan akhir bulan selalu selisih. Sistem yang longgar adalah undangan terbuka untuk kelalaian.</p>
+              </li>
+              <li>
+                <h3>Aplikasi kasir yang ikut pingsan saat WiFi mati</h3>
+                <p>Pembeli di depan meja tidak peduli soal gangguan provider. Aplikasi yang tidak bisa membuka katalog dari perangkat sendiri saat offline bukan alat kerja toko, melainkan beban tambahan.</p>
+              </li>
+              <li>
+                <h3>Asal murah, data toko telanjang</h3>
+                <p>Banyak skrip kasir gratisan atau proyek tugas kuliah yang dijual ulang sebagai produk bisnis. Tanpa pembatasan akses, tanpa proteksi brute-force, dan tanpa pencatatan audit. Begitu ada yang iseng mengintip laporan omzet, pemilik toko tidak pernah tahu dari mana bocornya.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="mulai">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="section-title">Tiga langkah untuk mulai merapikan meja kasir.</h2>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-item">
+              <span>01</span>
+              <h3>Masuk atau daftarkan toko</h3>
+              <p>Buka halaman login untuk masuk ke akun aktif, mendaftarkan toko baru, atau memasukkan kode lisensi ekosistem Sivilize.</p>
+            </div>
+            <div class="step-item">
+              <span>02</span>
+              <h3>Pilih mode dan isi katalog</h3>
+              <p>Tentukan mode operasional usaha Anda, lalu masukkan produk beserta harga modal, harga jual, dan stok awal.</p>
+            </div>
+            <div class="step-item">
+              <span>03</span>
+              <h3>Mulai transaksi dan tutup shift</h3>
+              <p>Scan barcode, terima tunai atau QRIS, cetak struk thermal, lalu cek rekap omzet dan keuntungan bersih tanpa menghitung ulang tengah malam.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="section-title">Pertanyaan yang sering ditanyakan.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Kenapa bahasa di halaman ini terdengar blak-blakan dan sarkas?</summary>
+              <p>Karena cara paling cepat menghentikan kebocoran uang toko adalah berhenti menutup mata pada kebiasaan lama. Terlalu banyak pemilik usaha menunda pakai sistem rapi karena merasa catatan manual masih cukup, sementara data internal usaha dan uang harian terus tercecer tanpa jejak.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Apakah SiKasir tetap bisa dipakai kalau koneksi internet sedang jelek?</summary>
+              <p>Bisa. Katalog produk dimuat langsung dari cache lokal perangkat sehingga kasir tidak terkunci layar loading. Sinkronisasi ke server berjalan di latar belakang saat koneksi kembali stabil.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Printer dan scanner apa yang didukung?</summary>
+              <p>Mendukung printer thermal ukuran 58mm dan 80mm. Untuk barcode, Anda bisa memakai kamera HP, webcam, maupun hardware scanner barcode USB standar.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Saya sudah punya akun atau kode lisensi, di mana masuknya?</summary>
+              <p>Klik tombol Masuk Kasir di pojok kanan atas atau langsung buka halaman /login. Di sana tersedia tiga tab: Masuk Akun, Daftar Toko, dan Aktivasi Lisensi.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Apakah tersedia versi aplikasi Android?</summary>
+              <p>Tersedia. Anda bisa mengunduh file APK langsung dari tombol Unduh APK Android di halaman ini atau memakai versi Web PWA dari browser HP.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-cta">
+        <div class="wrap closing-inner">
+          <div>
+            <h2>Siap merapikan kasir hari ini?</h2>
+            <p>Masuk ke ruang kerja SiKasir, pasang di HP Android, atau hubungi tim PT Sivilize Corp Indonesia untuk konsultasi kebutuhan cabang.</p>
+          </div>
+          <div class="hero-cta" style="margin-top: 0;">
+            <a class="btn btn-primary" href="/login.html">Masuk ke SiKasir</a>
+            <a class="btn btn-dark" href="https://wa.me/6281338219957?text=Halo%20PT%20Sivilize%20Corp%20Indonesia%2C%20saya%20ingin%20konsultasi%20SiKasir." target="_blank" rel="noopener noreferrer">Hubungi WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div>
+          <strong>SiKasir</strong> oleh PT Sivilize Corp Indonesia (NIB 0207260103661)
+        </div>
+        <div class="footer-links">
+          <a href="/login.html">Masuk Akun</a>
+          <a href="/download/apk">Unduh APK</a>
+          <a href="https://sivilizecorp.com" target="_blank" rel="noopener noreferrer">Sivilize Corp</a>
+          <a href="https://sivilizecorp.com/manifesto" target="_blank" rel="noopener noreferrer">Manifesto Induk</a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

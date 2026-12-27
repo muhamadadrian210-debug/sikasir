@@ -153,7 +153,7 @@ export async function api(path, opts = {}) {
       localStorage.removeItem('sikasir_token');
       localStorage.removeItem('sikasir_user');
       localStorage.removeItem('sikasir_app_mode');
-      window.location.href = '/';
+      window.location.href = '/login.html';
     }
     throw err;
   }

@@ -28,6 +28,10 @@
       "dest": "public/index.html"
     },
     {
+      "src": "/login",
+      "dest": "public/login.html"
+    },
+    {
       "src": "/ceo",
       "dest": "public/ceo.html"
     },
